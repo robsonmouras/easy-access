@@ -1,4 +1,4 @@
-﻿import { useNavigate } from 'react-router-dom'
+import { useNavigate } from 'react-router-dom'
 import { useCompany } from '../contexts/CompanyContext'
 import { useAuth } from '../contexts/AuthContext'
 import { Building2, Plus, X } from 'lucide-react'
@@ -82,7 +82,7 @@ const Sidebar = ({ sidebarOpen, setSidebarOpen, showCompanyForm, setShowCompanyF
                   setShowCompanyForm(true)
                   setSidebarOpen(false)
                 }}
-                className="w-full flex items-center justify-center gap-2 bg-ea-accent text-white px-4 py-2 rounded-lg hover:bg-ea-accent-dark transition-colors"
+                className="w-full flex items-center justify-center gap-2 bg-ea-accent text-ea-on-accent px-4 py-2 rounded-lg hover:bg-ea-accent-dark transition-colors"
               >
                 <Plus className="w-4 h-4" />
                 Nova Empresa

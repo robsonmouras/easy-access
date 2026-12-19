@@ -1,4 +1,4 @@
-﻿import { useState, useEffect } from 'react'
+import { useState, useEffect } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { useAuth } from '../contexts/AuthContext'
 import { useCompany } from '../contexts/CompanyContext'
@@ -126,7 +126,7 @@ const Home = () => {
               {canCreateCompany && (
                 <button
                   onClick={() => setShowCompanyForm(true)}
-                  className="flex items-center gap-2 bg-ea-accent text-white font-semibold px-4 py-2 rounded-lg hover:bg-ea-accent-dark transition-colors"
+                  className="flex items-center gap-2 bg-ea-accent text-ea-on-accent font-semibold px-4 py-2 rounded-lg hover:bg-ea-accent-dark transition-colors"
                 >
                   <Plus className="w-5 h-5" />
                   Nova Empresa
@@ -163,7 +163,7 @@ const Home = () => {
               {canCreateCompany && !searchTerm && (
                 <button
                   onClick={() => setShowCompanyForm(true)}
-                  className="bg-ea-accent text-white font-semibold px-4 py-2 rounded-lg hover:bg-ea-accent-dark transition-colors"
+                  className="bg-ea-accent text-ea-on-accent font-semibold px-4 py-2 rounded-lg hover:bg-ea-accent-dark transition-colors"
                 >
                   Criar Primeira Empresa
                 </button>
@@ -195,7 +195,7 @@ const Home = () => {
                     </div>
 
                     {canManageMenu && (
-                      <div className="relative z-50" onClick={e => e.stopPropagation()}>
+                      <div className="relative z-[41]" onClick={e => e.stopPropagation()}>
                         <button
                           onClick={() => setOpenMenuId(openMenuId === company.id ? null : company.id)}
                           className="p-2 text-gray-500 hover:bg-gray-100 rounded-lg transition-colors"

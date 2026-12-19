@@ -1,7 +1,7 @@
-﻿import { useState, useEffect } from 'react'
+import { useState, useEffect } from 'react'
 import { useNavigate, useSearchParams } from 'react-router-dom'
 import { supabase } from '../lib/supabase'
-import V4Logo from '../components/V4Logo'
+import BrandLogo from '../components/BrandLogo'
 import { Lock, AlertCircle, CheckCircle, Eye, EyeOff } from 'lucide-react'
 
 const SetPassword = () => {
@@ -130,7 +130,7 @@ const SetPassword = () => {
           <p className="text-gray-600 mb-4">{error}</p>
           <button
             onClick={() => navigate('/login')}
-            className="bg-ea-accent text-white font-semibold px-4 py-2 rounded-lg hover:bg-ea-accent-dark transition-colors"
+            className="bg-ea-accent text-ea-on-accent font-semibold px-4 py-2 rounded-lg hover:bg-ea-accent-dark transition-colors"
           >
             Ir para Login
           </button>
@@ -158,7 +158,7 @@ const SetPassword = () => {
       <div className="bg-white rounded-lg shadow-lg p-8 w-full max-w-md">
         <div className="text-center mb-8">
           <div className="flex justify-center mb-4">
-            <V4Logo className="h-14 w-auto" />
+            <BrandLogo className="h-14 w-auto" />
           </div>
           <h1 className="text-3xl font-bold text-ea-primary mb-2">Definir Senha</h1>
           <p className="text-gray-600">Crie uma senha segura para sua conta</p>
@@ -233,7 +233,7 @@ const SetPassword = () => {
           <button
             type="submit"
             disabled={loading}
-            className="w-full bg-ea-accent text-white py-2 px-4 rounded-lg font-semibold hover:bg-ea-accent-dark transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
+            className="w-full bg-ea-accent text-ea-on-accent py-2 px-4 rounded-lg font-semibold hover:bg-ea-accent-dark transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
           >
             {loading ? 'Definindo senha...' : 'Definir Senha'}
           </button>

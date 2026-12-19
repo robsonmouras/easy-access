@@ -3,6 +3,7 @@ import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-d
 const BASE = import.meta.env.BASE_URL.replace(/\/$/, '') || ''
 import { AuthProvider } from './contexts/AuthContext'
 import { CompanyProvider } from './contexts/CompanyContext'
+import { BrandingProvider } from './contexts/BrandingContext'
 import Login from './pages/Login'
 import Register from './pages/Register'
 import ForgotPassword from './pages/ForgotPassword'
@@ -13,10 +14,12 @@ import UserApproval from './pages/UserApproval'
 import Users from './pages/Users'
 import Cargos from './pages/Cargos'
 import TiposCredencial from './pages/TiposCredencial'
+import Configuracoes from './pages/Configuracoes'
 import ProtectedRoute from './components/ProtectedRoute'
 
 function App() {
   return (
+    <BrandingProvider>
     <AuthProvider>
       <CompanyProvider>
         <Router basename={BASE}>
@@ -78,6 +81,14 @@ function App() {
               }
             />
             <Route
+              path="/configuracoes"
+              element={
+                <ProtectedRoute>
+                  <Configuracoes />
+                </ProtectedRoute>
+              }
+            />
+            <Route
               path="/*"
               element={
                 <ProtectedRoute>
@@ -89,6 +100,7 @@ function App() {
         </Router>
       </CompanyProvider>
     </AuthProvider>
+    </BrandingProvider>
   )
 }
 

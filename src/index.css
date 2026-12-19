@@ -2,6 +2,20 @@
 @tailwind components;
 @tailwind utilities;
 
+/* Tema padrão (canais RGB). O tema salvo no banco sobrescreve estes valores. */
+:root {
+  --ea-primary:     29 29 29;     /* #1d1d1d */
+  --ea-secondary:   255 255 255;  /* #ffffff */
+  --ea-accent:      204 153 102;  /* #cc9966 */
+  --ea-accent-dark: 184 135 79;   /* #b8874f */
+  --ea-on-accent:   255 255 255;  /* #ffffff */
+  --ea-surface:     248 247 243;  /* #f8f7f3 */
+  --ea-dark:        13 13 13;     /* #0d0d0d */
+  --ea-neutral-800: 28 28 28;     /* #1c1c1c */
+  --ea-neutral-600: 102 102 102;  /* #666666 */
+  --ea-border:      231 224 207;  /* #e7e0cf */
+}
+
 body {
   margin: 0;
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',

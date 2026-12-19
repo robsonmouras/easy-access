@@ -181,7 +181,7 @@ export default function TiposCredencial() {
             </div>
             <button
               onClick={openCreate}
-              className="flex items-center gap-2 bg-ea-accent text-white font-semibold px-4 py-2 rounded-lg hover:bg-ea-accent-dark transition-colors"
+              className="flex items-center gap-2 bg-ea-accent text-ea-on-accent font-semibold px-4 py-2 rounded-lg hover:bg-ea-accent-dark transition-colors"
             >
               <Plus className="w-4 h-4" />
               <span className="hidden sm:inline">Novo Tipo</span>
@@ -282,7 +282,7 @@ export default function TiposCredencial() {
               type="submit"
               form="tipo-form"
               disabled={saving}
-              className="flex items-center gap-2 bg-ea-accent text-white font-semibold px-6 py-2 rounded-lg hover:bg-ea-accent-dark transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
+              className="flex items-center gap-2 bg-ea-accent text-ea-on-accent font-semibold px-6 py-2 rounded-lg hover:bg-ea-accent-dark transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
             >
               <Save className="w-4 h-4" />
               {saving ? 'Salvando...' : 'Salvar'}

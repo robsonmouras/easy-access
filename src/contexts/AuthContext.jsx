@@ -229,7 +229,12 @@ export const AuthProvider = ({ children }) => {
     if (error) throw error
   }
 
+  const refreshProfile = async () => {
+    if (user?.id) await fetchUserProfile(user.id)
+  }
+
   const value = {
+    refreshProfile,
     user,
     userProfile,
     loading,

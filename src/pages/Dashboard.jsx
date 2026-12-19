@@ -1,4 +1,4 @@
-﻿import { useState, useEffect } from 'react'
+import { useState, useEffect } from 'react'
 import { useSearchParams, useNavigate } from 'react-router-dom'
 import { useAuth } from '../contexts/AuthContext'
 import { useCompany } from '../contexts/CompanyContext'
@@ -207,7 +207,7 @@ const Dashboard = () => {
               <div className="flex gap-3 justify-center">
                 <button
                   onClick={() => navigate('/')}
-                  className="flex items-center gap-2 bg-ea-accent text-white font-semibold px-4 py-2 rounded-lg hover:bg-ea-accent-dark transition-colors"
+                  className="flex items-center gap-2 bg-ea-accent text-ea-on-accent font-semibold px-4 py-2 rounded-lg hover:bg-ea-accent-dark transition-colors"
                 >
                   <HomeIcon className="w-4 h-4" />
                   Ver Todas as Empresas
@@ -215,7 +215,7 @@ const Dashboard = () => {
                 {companies.length === 0 && (
                   <button
                     onClick={() => setShowCompanyForm(true)}
-                    className="bg-ea-accent text-white font-semibold px-4 py-2 rounded-lg hover:bg-ea-accent-dark transition-colors"
+                    className="bg-ea-accent text-ea-on-accent font-semibold px-4 py-2 rounded-lg hover:bg-ea-accent-dark transition-colors"
                   >
                     Criar Primeira Empresa
                   </button>
@@ -266,7 +266,7 @@ const Dashboard = () => {
                     {canCreate && (
                       <button
                         onClick={handleCreateCredential}
-                        className="flex items-center gap-2 bg-ea-accent text-white font-semibold px-4 py-2 rounded-lg hover:bg-ea-accent-dark transition-colors"
+                        className="flex items-center gap-2 bg-ea-accent text-ea-on-accent font-semibold px-4 py-2 rounded-lg hover:bg-ea-accent-dark transition-colors"
                       >
                         <Plus className="w-5 h-5" />
                         Nova Credencial

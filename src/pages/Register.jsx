@@ -1,8 +1,8 @@
-﻿import { useState } from 'react'
+import { useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { useAuth } from '../contexts/AuthContext'
 import { Mail, Lock, User, AlertCircle, CheckCircle } from 'lucide-react'
-import V4Logo from '../components/V4Logo'
+import BrandLogo from '../components/BrandLogo'
 
 const Register = () => {
   const [fullName, setFullName] = useState('')
@@ -51,7 +51,7 @@ const Register = () => {
         <div className="bg-white rounded-lg shadow-lg p-8">
           <div className="text-center mb-8">
             <div className="flex justify-center mb-4">
-              <V4Logo className="h-14 w-auto" />
+              <BrandLogo className="h-14 w-auto" />
             </div>
             <h1 className="text-3xl font-bold text-ea-primary mb-2">Criar Conta</h1>
             <p className="text-gray-600">Crie sua conta para acessar o sistema</p>
@@ -147,7 +147,7 @@ const Register = () => {
             <button
               type="submit"
               disabled={loading}
-              className="w-full bg-ea-accent text-white py-2 px-4 rounded-lg font-semibold hover:bg-ea-accent-dark transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
+              className="w-full bg-ea-accent text-ea-on-accent py-2 px-4 rounded-lg font-semibold hover:bg-ea-accent-dark transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
             >
               {loading ? 'Criando conta...' : 'Criar Conta'}
             </button>

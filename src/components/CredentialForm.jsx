@@ -137,7 +137,7 @@ const CredentialForm = ({ credential, onClose, companyId }) => {
             type="submit"
             form="credential-form"
             disabled={loading || tiposVisiveis.length === 0}
-            className="flex items-center gap-2 bg-ea-accent text-white font-semibold px-6 py-2 rounded-lg hover:bg-ea-accent-dark transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
+            className="flex items-center gap-2 bg-ea-accent text-ea-on-accent font-semibold px-6 py-2 rounded-lg hover:bg-ea-accent-dark transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
           >
             <Save className="w-4 h-4" />
             {loading ? 'Salvando...' : 'Salvar'}

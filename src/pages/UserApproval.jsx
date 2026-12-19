@@ -158,7 +158,7 @@ const UserApproval = () => {
                       <button
                         onClick={() => handleApprove(u)}
                         disabled={processing === u.id}
-                        className="flex items-center gap-1.5 bg-ea-accent text-white font-semibold px-4 py-2 rounded-lg hover:bg-ea-accent-dark transition-colors disabled:opacity-50 disabled:cursor-not-allowed text-sm"
+                        className="flex items-center gap-1.5 bg-ea-accent text-ea-on-accent font-semibold px-4 py-2 rounded-lg hover:bg-ea-accent-dark transition-colors disabled:opacity-50 disabled:cursor-not-allowed text-sm"
                       >
                         <CheckCircle className="w-4 h-4" />
                         Aprovar

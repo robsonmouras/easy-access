@@ -1,4 +1,9 @@
 /** @type {import('tailwindcss').Config} */
+
+// As cores vêm de variáveis CSS (canais RGB) definidas em src/index.css
+// e sobrescritas em tempo real pelo tema salvo em Configuração > Aparência.
+const v = (name) => `rgb(var(--ea-${name}) / <alpha-value>)`
+
 export default {
   content: [
     "./index.html",
@@ -7,15 +12,16 @@ export default {
   theme: {
     extend: {
       colors: {
-        'ea-primary':      '#1d1d1d',  // dark — text, nav, dark sections
-        'ea-secondary':    '#ffffff',  // white
-        'ea-accent':       '#cc9966',  // gold — buttons, highlights (matches logo icon)
-        'ea-accent-dark':  '#b8874f',  // gold hover
-        'ea-surface':      '#f8f7f3',  // warm cream — page backgrounds
-        'ea-dark':         '#0d0d0d',  // very dark — footer, hero dark sections
-        'ea-neutral-800':  '#1c1c1c',  // dark neutral
-        'ea-neutral-600':  '#666666',  // body text gray
-        'ea-border':       '#e7e0cf',  // subtle warm border
+        'ea-primary':      v('primary'),      // escuro: textos, nav, item ativo
+        'ea-secondary':    v('secondary'),    // branco
+        'ea-accent':       v('accent'),       // cor da marca: botões, destaques
+        'ea-accent-dark':  v('accent-dark'),  // hover do accent
+        'ea-on-accent':    v('on-accent'),    // texto sobre o accent
+        'ea-surface':      v('surface'),      // fundo das páginas
+        'ea-dark':         v('dark'),         // títulos
+        'ea-neutral-800':  v('neutral-800'),
+        'ea-neutral-600':  v('neutral-600'),
+        'ea-border':       v('border'),       // borda suave
       },
     },
   },

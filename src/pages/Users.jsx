@@ -383,7 +383,7 @@ export default function Users() {
             {isSuperAdmin && (
               <button
                 onClick={() => { resetInvite(); setShowInvite(true) }}
-                className="flex items-center gap-2 bg-ea-accent text-white font-semibold px-4 py-2 rounded-lg hover:bg-ea-accent-dark transition-colors"
+                className="flex items-center gap-2 bg-ea-accent text-ea-on-accent font-semibold px-4 py-2 rounded-lg hover:bg-ea-accent-dark transition-colors"
               >
                 <UserPlus className="w-4 h-4" />
                 <span className="hidden sm:inline">Convidar Usuário</span>
@@ -470,7 +470,7 @@ export default function Users() {
               type="submit"
               form="invite-form"
               disabled={inviteLoading}
-              className="flex items-center gap-2 bg-ea-accent text-white font-semibold px-6 py-2 rounded-lg hover:bg-ea-accent-dark transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
+              className="flex items-center gap-2 bg-ea-accent text-ea-on-accent font-semibold px-6 py-2 rounded-lg hover:bg-ea-accent-dark transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
             >
               {inviteLoading ? 'Criando...' : 'Convidar'}
             </button>
@@ -540,7 +540,7 @@ export default function Users() {
               <button
                 onClick={saveEditPermissions}
                 disabled={editSaving}
-                className="flex items-center gap-2 bg-ea-accent text-white font-semibold px-6 py-2 rounded-lg hover:bg-ea-accent-dark transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
+                className="flex items-center gap-2 bg-ea-accent text-ea-on-accent font-semibold px-6 py-2 rounded-lg hover:bg-ea-accent-dark transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
               >
                 <Save className="w-4 h-4" />
                 {editSaving ? 'Salvando...' : 'Salvar'}
@@ -1062,7 +1062,7 @@ function PendingTab({ pending, processing, isSuperAdmin, onApprove, onReject }) 
                   <button
                     onClick={() => onApprove(u)}
                     disabled={processing === u.id}
-                    className="flex items-center gap-1.5 bg-ea-accent text-white font-semibold px-3 py-1.5 rounded-lg hover:bg-ea-accent-dark transition-colors disabled:opacity-50 disabled:cursor-not-allowed text-sm"
+                    className="flex items-center gap-1.5 bg-ea-accent text-ea-on-accent font-semibold px-3 py-1.5 rounded-lg hover:bg-ea-accent-dark transition-colors disabled:opacity-50 disabled:cursor-not-allowed text-sm"
                   >
                     <CheckCircle className="w-4 h-4" />
                     <span className="hidden sm:inline">Aprovar</span>
